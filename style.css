@@ -1,0 +1,112 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-page{
+    background-image: url(https://i.pinimg.com/736x/b9/52/ab/b952ab4207a489aab8e0497991d14f54.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container{
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.login-container h2{
+    color: #5a3e2b;
+}
+
+.login-container input{
+    width: 100px;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.login-container button{
+    width: 100%;
+    padding: 10px;
+    background: #8b5e3c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login-container button;hover{
+    background: #6b4226;
+}
+
+.table-page{
+   background-image: url("https://i.pinimg.com/736x/21/27/e0/2127e08078b1cbb5721e4e7c8b15b724.jpg");
+   background-size: cover;
+   background-position: center;
+   background-attachment: fixed;
+   min-height: 100vh;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.logout{
+    background: #8b5e3c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.logout:hover{
+    background-color: #6b4226;
+}
+
+h1{
+    text-align: center;
+    color: #5a3e2b;
+    margin-bottom: 20px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+th{
+    background: #8b5e3c;
+    color: white;
+    padding: 12px;
+}
+
+td{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover{
+    background: #f2e5dc;
+}
